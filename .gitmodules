@@ -1,0 +1,9 @@
+[submodule "hw"]
+	path = hw
+	url = https://github.com/nvdla/hw.git
+	branch = nvdlav1
+
+[submodule "sw"]
+	path = sw
+	url = https://github.com/nvdla/sw.git
+	branch = master

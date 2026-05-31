@@ -1,0 +1,15 @@
+# Local WSL distro storage
+wsl/**/ext4.vhdx
+wsl/**/*.vhdx
+
+# Build outputs and caches
+build/
+out/
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db

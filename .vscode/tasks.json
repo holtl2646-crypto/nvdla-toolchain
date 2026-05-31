@@ -1,0 +1,41 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "NVDLA: check WSL environment",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}\\scripts\\check-nvdla-wsl.ps1"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "NVDLA: run sanity0 in WSL",
+      "type": "shell",
+      "command": "wsl",
+      "args": [
+        "-d",
+        "Ubuntu-NVDLA",
+        "--",
+        "bash",
+        "-lc",
+        "cd /home/nvdla/nvdla-toolchain/hw/verif/verilator && make run TEST=sanity0"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "NVDLA: open WSL shell",
+      "type": "shell",
+      "command": "wsl",
+      "args": [
+        "-d",
+        "Ubuntu-NVDLA"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "files.eol": "\n",
+  "files.associations": {
+    "*.v": "verilog",
+    "*.sv": "systemverilog",
+    "*.vh": "verilog",
+    "*.f": "plaintext",
+    "*.txn": "plaintext"
+  },
+  "terminal.integrated.defaultProfile.windows": "PowerShell",
+  "makefile.configureOnOpen": false
+}
