@@ -5,6 +5,7 @@ wsl/**/*.vhdx
 # Build outputs and caches
 build/
 out/
+.understand-anything/
 *.log
 *.tmp
 *.bak
